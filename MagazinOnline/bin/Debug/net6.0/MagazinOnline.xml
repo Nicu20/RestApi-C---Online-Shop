@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MagazinOnline</name>
+    </assembly>
+    <members>
+        <member name="M:MagazinOnline.Controllers.AccountController.Login(MagazinOnline.Models.LoginModel)">
+            <summary>
+            Autentifică un utilizator și returnează un token JWT
+            </summary>
+            <param name="model">Datele de autentificare</param>
+            <returns>Token JWT și informații despre utilizator</returns>
+            <response code="200">Autentificare reușită</response>
+            <response code="401">Autentificare eșuată</response>
+        </member>
+    </members>
+</doc>
